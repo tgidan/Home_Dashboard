@@ -1410,27 +1410,33 @@
     "SQL Injection Fundamentals": [
       {
         "name": "Introduction",
-        "done": false
+        "done": true,
+        "date": "2026-11-30"
       },
       {
         "name": "Intro to Databases",
-        "done": false
+        "done": true,
+        "date": "2026-11-30"
       },
       {
         "name": "Types of Databases",
-        "done": false
+        "done": true,
+        "date": "2026-11-30"
       },
       {
         "name": "Intro to MySQL",
-        "done": false
+        "done": true,
+        "date": "2026-11-30"
       },
       {
         "name": "SQL Statements",
-        "done": false
+        "done": true,
+        "date": "2026-11-30"
       },
       {
         "name": "Query Results",
-        "done": false
+        "done": true,
+        "date": "2026-11-30"
       },
       {
         "name": "SQL Operators",
