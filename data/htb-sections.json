@@ -1474,15 +1474,18 @@
       },
       {
         "name": "Reading Files",
-        "done": false
+        "done": true,
+        "date": "2026-12-02"
       },
       {
         "name": "Writing Files",
-        "done": false
+        "done": true,
+        "date": "2026-12-02"
       },
       {
         "name": "Mitigating SQL Injection",
-        "done": false
+        "done": true,
+        "date": "2026-12-02"
       },
       {
         "name": "Skills Assessment - SQL Injection Fundamentals",
