@@ -1445,23 +1445,28 @@
       },
       {
         "name": "Intro to SQL Injections",
-        "done": false
+        "done": true,
+        "date": "2026-12-01"
       },
       {
         "name": "Subverting Query Logic",
-        "done": false
+        "done": true,
+        "date": "2026-12-01"
       },
       {
         "name": "Using Comments",
-        "done": false
+        "done": true,
+        "date": "2026-12-01"
       },
       {
         "name": "Union Clause",
-        "done": false
+        "done": true,
+        "date": "2026-12-01"
       },
       {
         "name": "Union Injection",
-        "done": false
+        "done": true,
+        "date": "2026-12-02"
       },
       {
         "name": "Database Enumeration",
