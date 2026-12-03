@@ -1489,7 +1489,8 @@
       },
       {
         "name": "Skills Assessment - SQL Injection Fundamentals",
-        "done": false
+        "done": true,
+        "date": "2026-12-03"
       }
     ],
     "SQLMap Essentials": [
