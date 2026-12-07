@@ -1497,15 +1497,18 @@
     "SQLMap Essentials": [
       {
         "name": "SQLMap Overview",
-        "done": false
+        "done": true,
+        "date": "2026-12-07"
       },
       {
         "name": "Getting Started with SQLMap",
-        "done": false
+        "done": true,
+        "date": "2026-12-07"
       },
       {
         "name": "SQLMap Output Description",
-        "done": false
+        "done": true,
+        "date": "2026-12-07"
       },
       {
         "name": "Running SQLMap on an HTTP Request",
