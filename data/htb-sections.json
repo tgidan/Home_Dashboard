@@ -1512,11 +1512,13 @@
       },
       {
         "name": "Running SQLMap on an HTTP Request",
-        "done": false
+        "done": true,
+        "date": "2026-12-08"
       },
       {
         "name": "Handling SQLMap Errors",
-        "done": false
+        "done": true,
+        "date": "2026-12-07"
       },
       {
         "name": "Attack Tuning",
