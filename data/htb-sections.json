@@ -1522,27 +1522,33 @@
       },
       {
         "name": "Attack Tuning",
-        "done": false
+        "done": true,
+        "date": "2026-12-08"
       },
       {
         "name": "Database Enumeration",
-        "done": false
+        "done": true,
+        "date": "2026-12-08"
       },
       {
         "name": "Advanced Database Enumeration",
-        "done": false
+        "done": true,
+        "date": "2026-12-09"
       },
       {
         "name": "Bypassing Web Application Protections",
-        "done": false
+        "done": true,
+        "date": "2026-12-09"
       },
       {
         "name": "OS Exploitation",
-        "done": false
+        "done": true,
+        "date": "2026-12-10"
       },
       {
         "name": "Skills Assessment",
-        "done": false
+        "done": true,
+        "date": "2026-12-10"
       }
     ],
     "Cross-Site Scripting (XSS)": [
