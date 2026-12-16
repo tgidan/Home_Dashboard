@@ -1584,7 +1584,8 @@
       },
       {
         "name": "Phishing",
-        "done": false
+        "done": true,
+        "date": "2026-12-16"
       },
       {
         "name": "Session Hijacking",
