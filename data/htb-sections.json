@@ -1554,27 +1554,33 @@
     "Cross-Site Scripting (XSS)": [
       {
         "name": "Intro to XSS",
-        "done": false
+        "done": true,
+        "date": "2026-12-10"
       },
       {
         "name": "Stored XSS",
-        "done": false
+        "done": true,
+        "date": "2026-12-15"
       },
       {
         "name": "Reflected XSS",
-        "done": false
+        "done": true,
+        "date": "2026-12-15"
       },
       {
         "name": "DOM XSS",
-        "done": false
+        "done": true,
+        "date": "2026-12-15"
       },
       {
         "name": "XSS Discovery",
-        "done": false
+        "done": true,
+        "date": "2026-12-16"
       },
       {
         "name": "Defacing",
-        "done": false
+        "done": true,
+        "date": "2026-12-16"
       },
       {
         "name": "Phishing",
