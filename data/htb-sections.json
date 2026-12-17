@@ -1589,15 +1589,18 @@
       },
       {
         "name": "Session Hijacking",
-        "done": false
+        "done": true,
+        "date": "2026-12-17"
       },
       {
         "name": "XSS Prevention",
-        "done": false
+        "done": true,
+        "date": "2026-12-17"
       },
       {
         "name": "Skills Assessment",
-        "done": false
+        "done": true,
+        "date": "2026-12-17"
       }
     ],
     "File Inclusion": [
