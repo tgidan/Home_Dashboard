@@ -1606,19 +1606,23 @@
     "File Inclusion": [
       {
         "name": "Intro to File Inclusions",
-        "done": false
+        "done": true,
+        "date": "2026-12-17"
       },
       {
         "name": "Local File Inclusion (LFI)",
-        "done": false
+        "done": true,
+        "date": "2026-12-18"
       },
       {
         "name": "Basic Bypasses",
-        "done": false
+        "done": true,
+        "date": "2026-12-18"
       },
       {
         "name": "PHP Filters",
-        "done": false
+        "done": true,
+        "date": "2026-12-18"
       },
       {
         "name": "PHP Wrappers",
