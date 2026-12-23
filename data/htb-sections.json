@@ -1651,7 +1651,8 @@
       },
       {
         "name": "File Inclusion Prevention",
-        "done": false
+        "done": true,
+        "date": "2026-12-23"
       },
       {
         "name": "Skills Assessment - File Inclusion",
