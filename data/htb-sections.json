@@ -1626,19 +1626,23 @@
       },
       {
         "name": "PHP Wrappers",
-        "done": false
+        "done": true,
+        "date": "2026-12-22"
       },
       {
         "name": "Remote File Inclusion (RFI)",
-        "done": false
+        "done": true,
+        "date": "2026-12-22"
       },
       {
         "name": "LFI and File Uploads",
-        "done": false
+        "done": true,
+        "date": "2026-12-22"
       },
       {
         "name": "Log Poisoning",
-        "done": false
+        "done": true,
+        "date": "2026-12-23"
       },
       {
         "name": "Automated Scanning",
