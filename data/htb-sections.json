@@ -1656,21 +1656,25 @@
       },
       {
         "name": "Skills Assessment - File Inclusion",
-        "done": false
+        "done": true,
+        "date": "2026-12-25"
       }
     ],
     "File Upload Attacks": [
       {
         "name": "Intro to File Upload Attacks",
-        "done": false
+        "done": true,
+        "date": "2026-12-25"
       },
       {
         "name": "Absent Validation",
-        "done": false
+        "done": true,
+        "date": "2026-12-25"
       },
       {
         "name": "Upload Exploitation",
-        "done": false
+        "done": true,
+        "date": "2026-12-25"
       },
       {
         "name": "Client-Side Validation",
