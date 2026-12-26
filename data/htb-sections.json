@@ -1678,15 +1678,18 @@
       },
       {
         "name": "Client-Side Validation",
-        "done": false
+        "done": true,
+        "date": "2026-12-26"
       },
       {
         "name": "Blacklist Filters",
-        "done": false
+        "done": true,
+        "date": "2026-12-26"
       },
       {
         "name": "Whitelist Filters",
-        "done": false
+        "done": true,
+        "date": "2026-12-26"
       },
       {
         "name": "Type Filters",
