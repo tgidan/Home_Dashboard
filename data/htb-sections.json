@@ -1693,15 +1693,18 @@
       },
       {
         "name": "Type Filters",
-        "done": false
+        "done": true,
+        "date": "2026-12-28"
       },
       {
         "name": "Limited File Uploads",
-        "done": false
+        "done": true,
+        "date": "2026-12-28"
       },
       {
         "name": "Other Upload Attacks",
-        "done": false
+        "done": true,
+        "date": "2026-12-28"
       },
       {
         "name": "Preventing File Upload Vulnerabilities",
