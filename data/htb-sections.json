@@ -1735,7 +1735,8 @@
       },
       {
         "name": "Other Injection Operators",
-        "done": false
+        "done": true,
+        "date": "2027-01-01"
       },
       {
         "name": "Identifying Filters",
