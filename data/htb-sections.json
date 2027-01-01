@@ -1720,15 +1720,18 @@
     "Command Injections": [
       {
         "name": "Intro to Command Injections",
-        "done": false
+        "done": true,
+        "date": "2027-01-01"
       },
       {
         "name": "Detection",
-        "done": false
+        "done": true,
+        "date": "2027-01-01"
       },
       {
         "name": "Injecting Commands",
-        "done": false
+        "done": true,
+        "date": "2027-01-01"
       },
       {
         "name": "Other Injection Operators",
