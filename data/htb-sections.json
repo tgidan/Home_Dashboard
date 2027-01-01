@@ -1708,11 +1708,13 @@
       },
       {
         "name": "Preventing File Upload Vulnerabilities",
-        "done": false
+        "done": true,
+        "date": "2026-12-31"
       },
       {
         "name": "Skills Assessment - File Upload Attacks",
-        "done": false
+        "done": true,
+        "date": "2027-01-01"
       }
     ],
     "Command Injections": [
